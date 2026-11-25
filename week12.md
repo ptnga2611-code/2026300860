@@ -14,3 +14,4 @@
   - Tổng số hành khách Nữ + Hạng 1 (`=COUNTIFS(E:E, "female", C:C, 1)`): **94 người**
   - Số hành khách Nữ + Hạng 1 + Sống sót (`=COUNTIFS(E:E, "female", C:C, 1, B:B, 1)`): **91 người**
   - Tỷ lệ sống sót tính bằng công thức (`91 / 94`): **96,81%** (khớp với bảng tổng hợp `생존율 요약`).
+*Cập nhật kiểm tra lần 2.*
