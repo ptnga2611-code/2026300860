@@ -10,3 +10,4 @@ Qua biểu đồ cột và bản đồ nhiệt, có thể thấy rõ tỷ lệ s
 - **Tên quy tắc:** Quy tắc dự đoán theo giới tính và hạng vé
 - **Nội dung quy tắc:** Nếu hành khách là nữ thuộc hạng 1 hoặc hạng 2 thì dự đoán **Sống sót**; các trường hợp còn lại (nữ hạng 3 và toàn bộ nam giới) dự đoán **Tử vong**.
 - **Độ chính xác ước lượng:** Khoảng 78% - 80%.
+- **Bổ sung (v2):** Nếu kết hợp thêm yếu tố độ tuổi, hành khách là trẻ em (dưới 10 tuổi) ở hạng 1 và hạng 2 cũng có tỷ lệ sống sót cao và được dự đoán là **Sống sót**.
